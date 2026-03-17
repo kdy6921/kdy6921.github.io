@@ -33,27 +33,40 @@ const PROFILE = {
 
 const EXPERIENCES = [
   {
-    company: "Tech Innovators",
-    role: "Senior Software Engineer",
-    period: "2022.03 - Present",
-    description: "차세대 이커머스 플랫폼의 마이크로서비스 아키텍처 설계 및 개발 주도. 결제 시스템 성능을 40% 개선했습니다.",
-    tags: ["React", "Node.js", "AWS", "Kubernetes"]
+    company: "망고부스트코리아",
+    role: "System Software Engineer",
+    period: "2023.12~",
+    description: "네트워크 가속기인 TOE를 지원하는 라이브러리 개발 및 사내 검증 시스템 자동화 서비스 구현 및 유지를 담당합니다.",
+    tags: ["C++", "Python", "Networking", "Automation"]
   },
   {
-    company: "Creative Studio",
-    role: "Frontend Developer",
-    period: "2020.01 - 2022.02",
-    description: "인터랙티브 웹 에이전시에서 다양한 브랜드의 랜딩 페이지 및 대시보드 제작. 디자인 시스템 구축에 참여했습니다.",
-    tags: ["TypeScript", "Next.js", "Tailwind CSS"]
+    company: "팀그라인더",
+    role: "Backend Engineer",
+    period: "2022.04~2023.10",
+    description: "이커머스 사이트의 DB 및 로직 관리를 담당하고, AWS Fargate를 이용한 배포 파이프라인과 리소스 관리를 하였습니다.",
+    tags: ["Kotlin", "Spring", "AWS"]
+  },
+  {
+    company: "버즈빌",
+    role: "Backend Engineer",
+    period: "2019.03~2022.03",
+    description: "디지털 광고 할당 로직 구현 및 유지를 했으며, Kubernetes를 이용한 MSA 구축 및 Airflow를 사용한 데이터 파이프라인 구축을 하였습니다.",
+    tags: ["Python", "Go", "AWS", "Airflow", "Kubernetes"]
   }
 ];
 
 const EDUCATION = [
   {
-    school: "한국대학교",
-    degree: "컴퓨터공학 학사",
-    period: "2014.03 - 2020.02",
-    details: "알고리즘 및 데이터 구조 전공, 수석 졸업"
+    school: "서울대학교",
+    degree: "석사",
+    period: "2017.03 - 2019.02",
+    details: "컴퓨터공학부 - 아키텍쳐 및 코드 최적화 연구실"
+  },
+  {
+    school: "POSTECH",
+    degree: "학사",
+    period: "2012.03 - 2017.02",
+    details: "컴퓨터공학과"
   }
 ];
 
@@ -75,16 +88,7 @@ const PROJECTS = [
 
 const PRESENTATIONS = [
   {
-    title: "Modern Frontend Architecture 2024",
-    event: "Tech Conference Seoul",
-    date: "2024.10",
-    link: "#"
-  },
-  {
-    title: "React Performance Optimization",
-    event: "Dev Meetup",
-    date: "2023.05",
-    link: "#"
+    
   }
 ];
 
